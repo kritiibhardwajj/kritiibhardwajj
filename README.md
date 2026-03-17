@@ -9,7 +9,7 @@ Currently practicing with different datasets to improve problem-solving and deci
 ## What I'm Working On
 
 - Practicing data analysis on real datasets  
-- Learning machine learning step by step  
+- Learning machine learning and artificial intelligence
 - Building small projects to apply concepts  
 
 ## Goals
